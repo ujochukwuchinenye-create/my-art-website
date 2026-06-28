@@ -1,0 +1,10 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="50" fill="#F4C6D7"/>
+  <rect x="120" y="120" width="960" height="660" rx="40" fill="#FFFFFF" opacity="0.8"/>
+  <text x="50%" y="50%" text-anchor="middle" fill="#7F6B79" font-family="Inter, sans-serif" font-size="52" font-weight="700" dy="18">
+    Replace this image
+  </text>
+  <text x="50%" y="60%" text-anchor="middle" fill="#7F6B79" font-family="Inter, sans-serif" font-size="28" opacity="0.8">
+    with your own product photo
+  </text>
+</svg>
